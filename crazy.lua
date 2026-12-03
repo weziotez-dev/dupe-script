@@ -1,4 +1,4 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/ej1P22FR5T/0"))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/50gFvd7mTO/0"))()
 loadstring(game:HttpGet("https://codeberg.org/elysiummm/whatthehelly/raw/branch/main/visual/aa_doop"))()
 local CoreGui    = game:GetService("CoreGui")
 local RunService = game:GetService("RunService")
